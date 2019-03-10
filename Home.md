@@ -18,13 +18,20 @@
 Webstorm IDE,Node,NPM ,Ionic,Cordova,Angular,TypeScript.
 
 **Installation**:
+
 1.To install Ionic use the command : npm install -g ionic
+
 2.To install Cordova Use the command : npm install -g cordova
-3.To create a new directory use the command : npm init 
-following to this command ,we get the package.json file
+
+3.To create a new directory use the command : npm init --
+following to this command ,we get the package.json file.
+
 4.To install Express use the command : npm install express --save
+
 5.To install npm package 'lodash' use the command : npm i --save lodash
+
 6.To install npm package 'yargs' use the command : npm i yargs --save
+
 
 
 
