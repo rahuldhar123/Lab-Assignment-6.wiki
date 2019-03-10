@@ -57,9 +57,13 @@ Displaying the output results of customer information.
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/add_result.PNG)
 
 **update_result**:
+It displays the results of the customer info updation.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/update_result.PNG)
 
 **remove_result**:
+It displays the results of the customer info removal.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/remove_result.PNG)
 
 
