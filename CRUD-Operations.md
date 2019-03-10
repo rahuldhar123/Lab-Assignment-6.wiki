@@ -36,9 +36,13 @@ following to this command ,we get the package.json file.
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/application_js.PNG)
 
 **Cust_application.js**:
+It displays the functions for adding the customer information.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/cust_application_js.PNG)
 
 **Json_file**:
+The customer information include ID number , name and email address.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/json_file.PNG)
 
 **read_alllist**:
@@ -48,6 +52,8 @@ following to this command ,we get the package.json file.
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/read_result.PNG)
 
 **add_result**:
+Displaying the output results of customer information.
+
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/add_result.PNG)
 
 **update_result**:
