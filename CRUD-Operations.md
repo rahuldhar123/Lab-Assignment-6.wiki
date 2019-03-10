@@ -67,6 +67,5 @@ It displays the results of the customer info removal.
 ![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/remove_result.PNG)
 
 
-
-
-
+**Contributions**:
+- Equally contributed and performed all the CRUD operations individually.
