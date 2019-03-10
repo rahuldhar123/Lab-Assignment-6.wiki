@@ -32,6 +32,30 @@ following to this command ,we get the package.json file.
 
 6.To install npm package 'yargs' use the command : npm i yargs --save
 
+**Application.js**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/application_js.PNG)
+
+**Cust_application.js**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/cust_application_js.PNG)
+
+**Json_file**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/json_file.PNG)
+
+**read_alllist**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/read_alllist.PNG)
+
+**read_result**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/read_result.PNG)
+
+**add_result**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/add_result.PNG)
+
+**update_result**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/update_result.PNG)
+
+**remove_result**:
+![](https://raw.githubusercontent.com/rahuldhar123/Lab-Assignment-6/master/remove_result.PNG)
+
 
 
 
