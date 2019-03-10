@@ -1,0 +1,28 @@
+
+                                    **ADVANCED SOFTWARE ENGINEERING**
+                                         **LAB ASSIGNMENT-6**
+
+**Team ID**:5-2
+**Team Members**: 1. Rahul Dhamerla
+                  2. Teja Devarapalli
+
+**Assignment**:
+1.Understand the source code app.js, note.js
+2.Apply what you have learnt by creating a new CRUD API for Customers data with some fields like customer_id, customer_name, customer_email etc. Create methods for adding a new customer, listing all the customers, updating a customer and deleting a customer.
+3.No UI is needed, create functions only using the given source code & express framework
+
+Requirements:
+Webstorm IDE,Node,NPM ,Ionic,Cordova,Angular,TypeScript.
+
+Installation:
+1.To install Ionic use the command : npm install -g ionic
+2.To install Cordova Use the command : npm install -g cordova
+3.To create a new directory use the command : npm init 
+following to this command ,we get the package.json file
+4.To install Express use the command : npm install express --save
+5.To install npm package 'lodash' use the command : npm i --save lodash
+6.To install npm package 'yargs' use the command : npm i yargs --save
+
+
+
+
